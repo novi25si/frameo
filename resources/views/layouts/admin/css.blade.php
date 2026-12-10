@@ -769,4 +769,164 @@
             text-align: center;
         }
     }
+
+    /* SIDEBAR ADMIN */
+    .admin-sidebar {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 230px;
+        height: calc(100vh - 70px);
+        background: #362614;
+        padding: 25px 16px;
+        display: flex;
+        flex-direction: column;
+        z-index: 100;
+    }
+
+    .sidebar-title {
+        color: #c9ad91;
+        font-size: 12px;
+        font-weight: bold;
+        margin-bottom: 18px;
+        padding-left: 12px;
+        letter-spacing: 1px;
+    }
+
+    .admin-sidebar a {
+        display: block;
+        color: #f5e8da;
+        text-decoration: none;
+        padding: 13px 12px;
+        border-radius: 8px;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .admin-sidebar a:hover,
+    .admin-sidebar a.active {
+        background: #ff7300;
+        color: white;
+    }
+
+    .admin-sidebar a span {
+        margin-right: 8px;
+    }
+
+    .sidebar-logout {
+        margin-top: auto;
+    }
+
+    .sidebar-logout button {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ff7300;
+        border-radius: 8px;
+        background: transparent;
+        color: white;
+        cursor: pointer;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    /* KONTEN ADMIN */
+    body:has(.admin-sidebar) .container {
+        max-width: none;
+        margin: 35px 30px 35px 260px;
+    }
+
+    /* KARTU DASHBOARD */
+    .dashboard-cards {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+    }
+
+    .dashboard-cards .card {
+        border-top: 4px solid #ff7300;
+    }
+
+    .dashboard-cards h3 {
+        font-size: 15px;
+        color: #765638;
+        margin-bottom: 12px;
+    }
+
+    .dashboard-cards h2 {
+        font-size: 30px;
+        color: #362614;
+        margin-bottom: 8px;
+    }
+
+    .dashboard-cards p {
+        font-size: 13px;
+        color: #927b65;
+    }
+
+    /* TAMPILAN LAYAR KECIL */
+    @media (max-width: 900px) {
+        .dashboard-cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        body:has(.admin-sidebar) .container {
+            margin-left: 250px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .admin-sidebar {
+            width: 160px;
+            padding: 20px 10px;
+        }
+
+        body:has(.admin-sidebar) .container {
+            margin: 25px 12px 25px 175px;
+        }
+
+        .dashboard-cards {
+            grid-template-columns: 1fr;
+        }
+    }
+    /* PERBAIKAN SIDEBAR UNTUK LAYAR KECIL */
+@media (max-width: 600px) {
+
+    .admin-sidebar {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .sidebar-title {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    .admin-sidebar {
+    min-height: calc(100vh - 78px);
+    height: auto;
+    box-sizing: border-box;
+
+    }
+
+    .admin-sidebar a {
+        margin-bottom: 0;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .sidebar-logout {
+        margin-top: 0;
+    }
+
+    body:has(.admin-sidebar) .container {
+        margin: 20px 12px;
+        padding: 0;
+    }
+}
 </style>

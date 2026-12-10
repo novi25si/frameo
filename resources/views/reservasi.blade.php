@@ -1,4 +1,4 @@
-@extends('layouts.admin.app')
+@extends('layouts.pelanggan.app')
 
 @section('title', 'FRAMEO - Form Reservasi')
 

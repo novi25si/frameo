@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string('jam');
             $table->string('metode_pembayaran');
             $table->string('bukti_pembayaran')->nullable();
-            $table->string('status')->default('Terkonfirmasi');
+            $table->string('status')->default('Menunggu Konfirmasi');
             $table->timestamps();
         });
     }
