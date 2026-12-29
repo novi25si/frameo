@@ -8,6 +8,8 @@ class Reservasi extends Model
 {
     protected $fillable = [
         'kode',
+        'email',
+        'whatsapp',
         'nama',
         'paket',
         'tanggal',
